@@ -1,0 +1,1 @@
+isp_x2_lan_topology.gns3project filter=lfs diff=lfs merge=lfs -text
